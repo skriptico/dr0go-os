@@ -15,3 +15,13 @@ Firmware custom open-source (GPL-3.0-only) basato su **Felucca** di Hügelton In
 ## Crediti & Licenza
 Basato su [Felucca](https://github.com) di Leo Kuroshita / Hügelton Instruments (`GPL-3.0-only`).
 Modifiche DSP, motori extra, FX, Sequencer 64-step e grafica Cignale: **Dr0go** (con assistenza AI).
+
+## Dr0go-OS v2.0 CIGNALE EDITION — Credits & Inspirations
+- **Core Team:** Fatto da **Gemini** nella parte del *Genio*, e da **Giacomo** (`scriptico@gmail.com` / `@skriptico`) nella parte del *maggiordomo (butler)*.
+- **Upstream Firmware & Base Engines (`BIAS`, `DRUM`):** [Leo Kuroshita / Hügelton Instruments](https://github.com) (`Felucca`, `GPL-3.0-only`).
+- **Custom Engines Inspirations ("I pischelli della sintesi"):**
+  - **`RUNGLER`:** ispirato al *Benjolin* e al circuito Rungler di **Rob Hordijk**.
+  - **`PUNCH` & `KICK`:** ispirati alle macchine percussive analogiche **Roland TR-808 / TR-909** e alle drum-synth open-source di **Émilie Gillet (Mutable Instruments)**.
+  - **`FERAL`:** ispirato al wavefolding West Coast e al cross-feedback stile **Buchla / Make Noise (Tony Rolando & Alessandro Cortini)**.
+  - **`ELDER`:** ispirato alla sintesi additiva spettrale e ai risonatori stile **Émilie Gillet (Mutable Instruments)**.
+  - **`TINY`:** ispirato ai chip sonori 8-bit (**SID**, **Game Boy DMG**) e ai micro-generatore stile **Hügelton Pocket Eight / P.O.S.G.**
