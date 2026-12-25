@@ -1,6 +1,6 @@
 # Dr0go-os
 
-[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)]
+![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)
 
 ## Install
 
