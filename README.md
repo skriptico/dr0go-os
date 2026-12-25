@@ -1,12 +1,6 @@
-# Felucca
+# Dr0go-os
 
-[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
-
-> Felucca is not actively maintained. I'm now developing [Fune](https://github.com/hugelton/Fune).
-
-Felucca is open-source custom synthesizer firmware for the **M-VAVE FM-1**.
-
-The FM-1 is the only supported hardware target. This project does not provide, maintain, or accept requests for ports to other devices or software platforms.
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)]
 
 ## Install
 
