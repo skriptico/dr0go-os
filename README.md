@@ -1,19 +1,22 @@
-# DR0GO-OS — Tekno & Ambient with a Twist
+# DR0GO-OS v3.5.0 — Custom Boutique Firmware for M-VAVE FM-1
 
-![License: GPL-3.0-only](https://shields.io)
+**DR0GO-OS** is an open-source custom synthesizer and groovebox firmware for the **M-VAVE FM-1** (JieLi AC791N / `pi32v2`), forked from [Felucca](https://github.com) by **Leo Kuroshita (@kurogedelic), Hügelton Instruments** (`GPL-3.0-only`).
 
-Custom firmware for **M-VAVE FM-1** — fork of [Felucca](https://github.com) by Leo Kuroshita / Hügelton Instruments (`GPL-3.0-only`).
+## Links & Web Tools
+- **Try in Browser, Manual & 1-Click USB Web Installer:** [skriptico.github.io/dr0go-os](https://github.io)
+- **Source Code Repository (`GPL-3.0-only`):** [https://github.com](https://github.com)
+- **Upstream Felucca Repository:** [https://github.com](https://github.com)
 
-- **Live Web Emulator (WASM):** https://github.io
-- **Operative Manual:** https://github.io
-- **Source Code:** https://github.com
+## Key Additions in DR0GO-OS v3.5.0
+- **14 Synthesis Engines:** `ANALOG`, `PHASE`, `LOFI`, `SAMPLE`, `VOICE`, `TRIO`, `WHEEL`, `GRAIN`, `PHYS`, `DRUM`, `NOISE`, `FM6`, `SLICE`, `KETCH`, `EMI`, plus custom engines (`RUNGLER`, `PUNCH`, `KICK`, `FERAL`, `ELDER`, `TINY`).
+- **18 Track Insert Effects (`OFF .. FRZRV`):** including `COMP`, `RING`, `DEST`, `EQ3`, `GEQ`, `SUBH`, `ACID` (24dB/oct resonant ladder), `GRAIN` (4-grain pitch-cloud & shimmer), and **`FRZRV`** (Breathing 4x4 Hadamard Cathedral & Auto-Retrigger Lossless Infinite Freeze Reverb).
+- **Generative Sequencer & Performance Tools:**
+  - **64-bit Turing Shift Register** (`5..64` steps + `SUPER FREEDOM`) on the Piano Roll.
+  - **Markov Call & Response** (`BACH`, `SATIE`, `APHEX`, `DUB ECHO`) on `D#5` and **Genie Sparkle** on `F#5`.
+  - **Drum Single-Row Randomizer:** select any drum lane (`F#3`) and press `D#5` (Regular Groove) or `F#5` (Wild IDM/Breakcore).
+  - **Per-Lane Drum Channel Strip** (hold any drum pad + turn `KNOB 1..4` for `VOL`, `TUNE`, `DECY`, `TONE`).
 
-## What's Inside (`v3.2.0`)
-- **`KETCH` & `EMI` Engines:** Lush dreamy/psychedelic ambient poly-synth (`KETCH`) and 6-model macro-synth (`EMI`), alongside 14 total DSP engines.
-- **Turing Shift Register (O&C Hemisphere):** Live 16-bit quantized melodic shift register on Piano Roll (`F#4` Prob, `G#4` Len/Mutate, `A#4` Capture).
-- **4-Grain Pitch-Cloud & Silky Shimmer (`GRAIN`):** Overlapping granular cloud + `ACID` 303 ladder filter among 17 per-track Insert FX.
-- **Contextual `OCT+` / `OCT-`:** Native octave shift when stopped, live Vinyl Pitch (`±1 BPM`) & Nudge (`±4 BPM`) in `PLAY`, and transpose on Piano Roll.
-- **HD Boar Modals & Turbo Encoders:** Custom 48×30 UI notifications for live performance shortcuts.
-
-## Credits & License
-Developed by **Giacomo Brunetti** (`skriptico@gmail.com`) & **Gemini**, built upon **Felucca** (`GPL-3.0-only`) by **Leo Kuroshita / Hügelton Instruments**, `felucca-bsp` (`MPL-2.0`), and `Felucca-Engines` (`MIT`).
+## Credits & Licences
+- **DR0GO-OS & Felucca:** Licensed under **GNU GPL-3.0-only** (see `LICENSE`, `LICENSING.md`, and `CREDITS.md`).
+- **Engines (`Felucca-Engines`):** **MIT** | **Hardware Layer (`felucca-bsp`):** **MPL-2.0** | **Samples & Mascot Art:** **CC0 1.0**.
+- Full contributor acknowledgements for upstream Felucca and DR0GO-OS are listed in [`CREDITS.md`](CREDITS.md).
