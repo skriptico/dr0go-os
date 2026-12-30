@@ -92,32 +92,40 @@
     </ul>
   </section>
   <section id="batteria">
-    <h2>4. Drum Machine: Volumi, Channel Strip &amp; Randomizer</h2>
-    <h3>A) Come cambiare Volumi, Pitch, Decay e Tono dei singoli strumenti DRUM</h3>
+    <h2>4. Drum Machine: Volumi Batteria &amp; Scolpire i Singoli Pezzi</h2>
+    <div class="note"><strong>Attenzione se sei dentro [SEQ]:</strong> dentro <kbd>SEQ</kbd> il tasto <kbd>EDIT</kbd> <strong>cancella lo step al cursore</strong>! Per aprire i volumi della batteria premi <strong>prima <kbd>HOME</kbd></strong> (1 click, la musica non si ferma) e poi <kbd>EDIT</kbd>. (Se cancelli uno step per sbaglio: tieni <kbd>SAVE</kbd> 0.5s per <strong>UNDO</strong>).</div>
+    <h3>A) Metodo A — Mixer Salvabile (1&ordf; schermata primi 4 pezzi, 2&ordf; schermata altri 4 pezzi)</h3>
     <table>
-      <thead><tr><th>Metodo</th><th>Come si fa</th><th>Cosa controlla</th></tr></thead>
+      <thead><tr><th>Passaggio</th><th>Controlli</th></tr></thead>
       <tbody>
-        <tr><td><strong>1. Channel Strip Live (ovunque)</strong></td><td>Tieni premuto un pad/tasto strumento (<kbd>F3</kbd>..<kbd>C5</kbd>) + gira <kbd>KNOB 1..4</kbd></td><td><kbd>KNOB 1</kbd> <code>VOL</code> (0..127), <kbd>KNOB 2</kbd> <code>TUNE</code> (-24..+24 st), <kbd>KNOB 3</kbd> <code>DECY</code> (-64..+63), <kbd>KNOB 4</kbd> <code>TONE</code> (-64..+63) dello strumento tenuto.</td></tr>
-        <tr><td><strong>2. Channel Strip a dito alzato</strong></td><td>Nella pagina <kbd>EDIT</kbd> (<code>EDIT 1</code>) su traccia DRUM, gira <kbd>KNOB 1..4</kbd> anche senza tenere il pad</td><td>Controlla <code>VOL</code>, <code>TUNE</code>, <code>DECY</code> e <code>TONE</code> dell'<strong>ultimo strumento toccato</strong> (mostrato sul popup OLED).</td></tr>
-        <tr><td><strong>3. Pagine LANES / LANES 2</strong></td><td>Premi <kbd>EDIT</kbd> per scorrere fino a <code>LANES</code> (ch 1–4) e <code>LANES 2</code> (ch 5–8)</td><td><kbd>KNOB 1..4</kbd> regolano direttamente i volumi dei 4 canali della pagina. Tieni <kbd>EDIT</kbd> per aprire i <strong>Mute per singolo canale</strong>.</td></tr>
+        <tr><td><strong>1. Esci da SEQ</strong></td><td>Premi <kbd>HOME</kbd> (1 click, la musica continua senza interruzioni).</td></tr>
+        <tr><td><strong>2. Scorri con <kbd>EDIT</kbd></strong></td><td>Premi <kbd>EDIT</kbd> pi&ugrave; volte: <code>EDIT 1</code> &rarr; <code>EDIT 2</code> &rarr; <strong><code>LANES</code> (3&deg; click)</strong> &rarr; <strong><code>LANES 2</code> (4&deg; click)</strong>.</td></tr>
+        <tr><td><strong>3. <code>LANES</code> (primi 4 pezzi)</strong></td><td><kbd>KNOB 1</kbd> = <code>KICK</code> &middot; <kbd>KNOB 2</kbd> = <code>SNARE</code> &middot; <kbd>KNOB 3</kbd> = <code>CLAP</code> &middot; <kbd>KNOB 4</kbd> = <code>HATCL</code> (<code>0..127</code>).</td></tr>
+        <tr><td><strong>4. <code>LANES 2</code> (altri 4 pezzi)</strong></td><td><kbd>KNOB 1</kbd> = <code>HATOP</code> &middot; <kbd>KNOB 2</kbd> = <code>TOM</code> &middot; <kbd>KNOB 3</kbd> = <code>RIM</code> &middot; <kbd>KNOB 4</kbd> = <code>BELL</code> (<code>0..127</code>). (Tieni <kbd>EDIT</kbd> per i Mute per singolo pezzo).</td></tr>
       </tbody>
     </table>
-    <h3>B) Griglia Batteria (SEQ) &amp; Tastini Illuminati</h3>
+    <h3>B) Metodo B — Pad-Hold Live stile Elektron Model:Cycles &amp; Colpo per Colpo</h3>
+    <table>
+      <thead><tr><th>Azione</th><th>Controllo / Risultato</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Pad-Hold (intero pezzo)</strong></td><td>Tieni premuto un colpo (<kbd>F3</kbd>=<code>KICK</code>, <kbd>G3</kbd>=<code>SNARE</code>, <kbd>A3</kbd>=<code>CLAP</code>, <kbd>B3</kbd>=<code>HATCL</code>, <kbd>C4</kbd>=<code>HATOP</code>, <kbd>D4</kbd>=<code>TOM</code>, <kbd>E4</kbd>=<code>RIM</code>, <kbd>F4</kbd>=<code>BELL</code>) + gira <kbd>KNOB 1..4</kbd>: <strong><code>VOL</code></strong> (<code>0..127</code>), <strong><code>TUNE</code></strong> (<code>-24..+24</code>), <strong><code>DECY</code></strong>, <strong><code>TONE</code></strong>.</td></tr>
+        <tr><td><strong>A dito alzato (<code>EDIT 1</code>)</strong></td><td>Nella pagina <code>EDIT 1</code> della traccia DRUM puoi girare <kbd>KNOB 1..4</kbd> (<code>VOL, TUNE, DECY, TONE</code>) anche dopo aver lasciato il pad dell'ultimo pezzo toccato.</td></tr>
+        <tr><td><strong>Colpo per colpo (singolo step)</strong></td><td>Sulla griglia <kbd>SEQ</kbd>, tieni premuto il <strong>tasto bianco dello step</strong> e gira <kbd>KNOB 1..4</kbd> (registra un Parameter Lock sull'ultima pagina aperta, es. <code>LANES</code> per il volume del singolo colpo; step + <kbd>EDIT</kbd> cancella i lock). Oppure in <kbd>SEQ</kbd> &rarr; <code>DETAIL</code> usa <kbd>KNOB 4</kbd> per <code>VEL</code> (<code>1..127</code>).</td></tr>
+      </tbody>
+    </table>
+    <h3>C) Griglia Batteria (SEQ) &amp; Drum Randomizer</h3>
     <table>
       <thead><tr><th>Tasto / Comando</th><th>Azione</th></tr></thead>
       <tbody>
-        <tr><td>Tasti bianchi (<kbd>F3</kbd> .. <kbd>G4</kbd>)</td><td><strong>Step 1–16</strong> della pagina corrente (illuminati dove c'&egrave; un colpo; i battiti <code>1, 5, 9, 13</code> brillano pi&ugrave; intensi per orientarsi al buio).</td></tr>
+        <tr><td>Tasti bianchi (<kbd>F3</kbd> .. <kbd>G4</kbd>)</td><td><strong>Step 1–16</strong> della pagina corrente (battiti <code>1, 5, 9, 13</code> pi&ugrave; luminosi).</td></tr>
         <tr><td>Primi 8 tasti neri (<kbd>F#3</kbd> .. <kbd>A#4</kbd>)</td><td>Seleziona la riga attiva: <code>KICK</code>, <code>SNARE</code>, <code>CLAP</code>, <code>HATCL</code>, <code>HATOP</code>, <code>TOM</code>, <code>RIM</code>, <code>BELL</code>.</td></tr>
-        <tr><td>Tap veloce su <kbd>C#5</kbd> (terzultimo nero)</td><td><strong>Clear Row:</strong> cancella istantaneamente tutti gli step della sola riga selezionata.</td></tr>
-        <tr><td>Tieni <kbd>C#5</kbd> + Tasto Bianco</td><td>Inserisce o rimuove l'<strong>Accent</strong> (velocity 127) sul singolo step.</td></tr>
-        <tr><td>Tap veloce su <kbd>D#5</kbd> (penultimo nero)</td><td><strong>Row Random Classico:</strong> genera un ritmo classico sulla riga attiva (5 stili: <em>4-on-4</em>, <em>Breakbeat</em>, <em>Electro 808</em>, <em>Boom-Bap</em>, <em>2-Step Garage</em>).</td></tr>
-        <tr><td>Tap veloce su <kbd>F#5</kbd> (ultimo nero)</td><td><strong>Row Random Follia:</strong> genera ritmi IDM / Breakcore sincopati con ratchet e accenti sulla riga attiva.</td></tr>
-        <tr><td>Press lungo (&gt; 0.35s) su <kbd>D#5</kbd> o <kbd>F#5</kbd></td><td><strong>Random All:</strong> genera in un colpo solo un intero beat su <strong>tutte e 8 le righe</strong> della batteria (Classico o Follia).</td></tr>
-        <tr><td><kbd>GLO</kbd> + <kbd>OCT+</kbd> (su traccia DRUM)</td><td><strong>Drum Kit Scramble:</strong> randomizza il kit (tra i 9 kit validi) insieme a Tune, Tone, Decay, Snap e Drive.</td></tr>
-        <tr><td><kbd>OCT-</kbd> / <kbd>OCT+</kbd> (nella griglia DRUM)</td><td><strong>Drum Shift &plusmn;1:</strong> ruota verticalmente tutte le 8 tracce della batteria spostando i pattern tra gli strumenti.</td></tr>
+        <tr><td>Tap <kbd>C#5</kbd> / Tieni <kbd>C#5</kbd> + Bianco</td><td><strong>Clear Row</strong> (cancella la riga) / Inserisce o rimuove l'<strong>Accent</strong> (vel 127).</td></tr>
+        <tr><td>Tap <kbd>D#5</kbd> / Tap <kbd>F#5</kbd> / Hold (&gt; 0.35s)</td><td><strong>Row Random Classico</strong> / <strong>Row Random Follia</strong> / Hold lungo: <strong>Random All</strong> su tutte e 8 le righe.</td></tr>
+        <tr><td><kbd>GLO</kbd> + <kbd>OCT+</kbd> / <kbd>OCT-</kbd>/<kbd>OCT+</kbd></td><td><strong>Drum Kit Scramble</strong> (9 kit) / <strong>Drum Shift &plusmn;1</strong> (ruota verticalmente i pattern tra gli 8 pezzi).</td></tr>
       </tbody>
     </table>
   </section>
+
   <section id="pianoroll">
     <h2>5. Piano Roll (SEQ su Tracce Synth) &amp; 303 Acid</h2>
     <p>Quando apri la pagina <strong>STEP (Piano Roll)</strong> su una traccia melodica con il sequencer fermo, i primi 5 tasti neri si illuminano trasformandosi in una <strong>barra comandi dedicata</strong>:</p>
@@ -158,13 +166,13 @@
       <li><strong>Smart Pattern Evolve (Tieni <kbd>ENV</kbd> &gt; 0.3s):</strong> se il pattern &egrave; vuoto (o con un doppio tap rapido entro 0.48s), espande automaticamente la lunghezza a <strong>64 step</strong> e compone un'intera linea melodica o ritmica; se il pattern esiste gi&agrave;, lo muta progressivamente (<code>EVOLVED</code>).</li>
       <li><strong>Live Fill Ratchet 3x (<kbd>GLO</kbd> + <kbd>ARP</kbd> in Play):</strong> attiva al volo un rullo/ratchet 3x sulla traccia attiva (<code>LIVE FILL: RATCHET 3X</code>).</li>
     </ul>
-    <h3>B) Sequencer Generativo nel Layer (SEQ / Griglia Generativa)</h3>
+    <h3>B) I 6 Tasti Neri Alti del Piano Roll (in PLAY)</h3>
     <ul>
       <li><kbd>F#4</kbd> <strong>Turing Probability:</strong> cicla tra <code>OFF</code>, <code>15%</code>, <code>35%</code>, <code>60%</code>, <code>85%</code> e <code>SUPER FREEDOM</code>.</li>
-      <li><kbd>G#4</kbd> <strong>Turing Length / Mutate:</strong> cambia la lunghezza del registro (<code>5, 7, 8, 12, 16, 32, 64</code> step) o muta il seed.</li>
-      <li><kbd>A#4</kbd> <strong>Live Scale / Root:</strong> cambia scala musicale o tonalit&agrave; in tempo reale.</li>
+      <li><kbd>G#4</kbd> <strong>Loop Length / Mutate:</strong> cicla lunghezza (<code>5..64</code> step) &middot; <strong><kbd>GLO</kbd> + <kbd>G#4</kbd>:</strong> muta subito il seme.</li>
+      <li><kbd>A#4</kbd> <strong>Live Scale / Root:</strong> 16 scale (incl. <code>HIJAZ</code>, <code>HIRAJOSHI</code>) &middot; <strong><kbd>GLO</kbd> + <kbd>A#4</kbd>:</strong> <code>Root +1</code>.</li>
       <li><kbd>C#5</kbd> <strong>Turing Capture:</strong> congela la melodia generata dentro gli step del sequencer (<code>CAPTURED!</code>).</li>
-      <li><kbd>D#5</kbd> <strong>Markov Call &amp; Response:</strong> genera una risposta melodica intelligente in 4 stili (<code>BACH</code>, <code>SATIE</code>, <code>APHEX</code>, <code>DUB ECHO</code>).</li>
+      <li><kbd>D#5</kbd> <strong>Markov Call &amp; Response:</strong> genera una risposta melodica intelligente in 4 stili (<code>BACH</code>, <code>SATIE</code>, <code>APHEX</code>, <code>DUB ECHO</code>) &middot; <strong><kbd>GLO</kbd> + <kbd>D#5</kbd>:</strong> rigenera.</li>
       <li><kbd>F#5</kbd> <strong>Genie Sparkle:</strong> aggiunge variazioni, ratchet e probabilit&agrave; agli step esistenti.</li>
     </ul>
   </section>
@@ -174,7 +182,7 @@
       <thead><tr><th>Cosa vuoi fare</th><th>Combinazione / Controllo</th><th>Dettagli</th></tr></thead>
       <tbody>
         <tr><td><strong>Cambiare BPM (senza toccare il Vinyl)</strong></td><td><kbd>GLO</kbd> + gira <kbd>SELECT</kbd> (ovunque!)</td><td>Regola il tempo BPM globale da qualsiasi schermata senza attivare il Vinyl Pitch. In alternativa apri <code>CLOCK</code> (<kbd>GLO</kbd>) e usa <kbd>SELECT</kbd> o <kbd>KNOB 1</kbd>.</td></tr>
-        <tr><td><strong>Tap Tempo</strong></td><td>Tieni premuto <kbd>GLO</kbd></td><td>Batti il tempo a ritmo per sincronizzare il BPM al volo.</td></tr>
+        <tr><td><strong>Tap Tempo / Velocit&agrave; singola traccia</strong></td><td>Tieni <kbd>GLO</kbd> / Tieni <kbd>SEQ</kbd></td><td>Tap Tempo globale &middot; In layer <kbd>SEQ</kbd>: <kbd>KNOB 1</kbd>=<code>LEN</code>, <kbd>KNOB 2</kbd>=<strong><code>DIV</code> (<code>1/32..1/1</code>, velocit&agrave; singola traccia)</strong>, <kbd>KNOB 3</kbd>=<code>SWING</code>, <kbd>KNOB 4</kbd>=<code>GATE</code>.</td></tr>
         <tr><td><strong>Vinyl Pitch (&plusmn;1 BPM stabile)</strong></td><td>In <strong>PLAY</strong>: tap rapido (&le; 180ms) su <kbd>OCT-</kbd> / <kbd>OCT+</kbd></td><td>Aumenta o diminuisce stabilmente il tempo di <strong>&plusmn;1 BPM</strong> come il pitch fader di un giradischi.</td></tr>
         <tr><td><strong>DJ Tempo Nudge (&plusmn;4 BPM temporaneo)</strong></td><td>In <strong>PLAY</strong>: tieni premuto (&gt; 180ms) <kbd>OCT-</kbd> / <kbd>OCT+</kbd></td><td>Frena o spinge il disco di <strong>&plusmn;4 BPM</strong> finch&eacute; tieni premuto; al rilascio <strong>ripristina esattamente i BPM originali</strong>.</td></tr>
         <tr><td><strong>Cambiare Ottava (da fermo o in Play)</strong></td><td>Da fermo: <kbd>OCT-</kbd> / <kbd>OCT+</kbd><br>In Play: <kbd>GLO</kbd> + <kbd>OCT-</kbd> / <kbd>OCT+</kbd></td><td>Sposta l'ottava della tastiera (<code>-3 .. +3</code>). Usando <kbd>GLO</kbd> cambi ottava anche in Play senza attivare il Vinyl Pitch.</td></tr>
