@@ -10,7 +10,8 @@
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
   .topbar { position:sticky; top:0; z-index:20; background:var(--surf); border-bottom:1px solid var(--bd); padding:12px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
-  .topbar a { color:var(--acc); text-decoration:none; font-weight:600; font-size:14px; margin-right:14px; }
+  a, a:visited { color:var(--acc); }
+  .topbar a, .topbar a:visited { color:var(--acc); text-decoration:none; font-weight:600; font-size:14px; margin-right:14px; }
   .theme-btn { background:var(--alt); color:var(--fg); border:1px solid var(--bd); border-radius:8px; padding:6px 12px; font-size:13px; font-weight:600; cursor:pointer; }
   .wrap { max-width:920px; margin:0 auto; padding:32px 20px 60px; }
   header.hero, section { background:var(--surf); border:1px solid var(--bd); border-radius:14px; padding:24px 28px; margin-bottom:22px; }
@@ -203,6 +204,8 @@
       <li><strong>LFO Quick Presets:</strong> scorciatoie rapide per modulazioni istantanee (incluso <code>TAPE VIBRATO</code>).</li>
       <li><strong>Trasposizione Rapida Ovunque:</strong> tieni <kbd>ARP</kbd> + <kbd>OCT-</kbd> / <kbd>OCT+</kbd> per trasporre il pattern della traccia attiva di &plusmn;1 semitono (o &plusmn;12 con <kbd>GLO</kbd>) da qualsiasi pagina.</li>
       <li><strong>Undo Universale:</strong> tieni premuto <kbd>SAVE</kbd> (&gt; 0.7s) per annullare l'ultima modifica al pattern, ai parametri o al caricamento preset.</li>
+      <li><strong>Screensaver Reattivo al BPM (3 tap su <kbd>HOME</kbd>):</strong> si attiva automaticamente dopo 20 secondi dall'accensione (e successivamente ogni 5 minuti di inattivit&agrave;, mai durante <code>REC</code>) con oscilloscopio a doppio nastro 3D e VU-meter sincronizzati al BPM. Tocca qualsiasi tasto o manopola per risvegliare lo schermo, oppure premi <strong>3 volte rapidamente <kbd>HOME</kbd></strong> (entro 1.2s) per disattivarlo o riattivarlo fino al riavvio (<code>SCREENSAVER: OFF / ON</code> nell'header).</li>
+      <li><strong>Audio Digitale Stereo via USB-C:</strong> collegando l'FM-1 al computer tramite cavo USB-C viene riconosciuto come scheda audio stereo class-compliant (<code>Felucca: USB Audio</code>, 48 kHz) per registrare direttamente su DAW, Audacity o OBS senza ronzii.</li>
     </ul>
   </section>
   <footer style="text-align:center;color:var(--muted);font-size:13px;margin-top:28px;">DR0GO-OS v3.5.0 &middot; Open Source Free Software (GPL-3.0-only) &middot; Giacomo Brunetti &amp; Gemini &middot; Upstream: Felucca (H&uuml;gelton Instruments).</footer>
